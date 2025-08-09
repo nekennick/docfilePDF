@@ -4,7 +4,6 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
 build/
 develop-eggs/
 dist/
@@ -21,20 +20,25 @@ wheels/
 .installed.cfg
 *.egg
 
+# PDF and Excel files
+*.pdf
+*.xlsx
+
 # Virtual Environment
 venv/
 ENV/
-.venv/
 
 # IDE
-.idea/
 .vscode/
+.idea/
 *.swp
 *.swo
 
-# Project specific
-*.pdf
-*.xlsx
-*.xls
-*.csv
-*.log
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
